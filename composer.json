@@ -1,0 +1,42 @@
+{
+  "name": "ambiscale/ambiscale-llms-friendly",
+  "description": "A WordPress plugin providing valuable data for LLM usage.",
+  "type": "wordpress-plugin",
+  "license": "GPL-2.0-or-later",
+  "keywords": [
+    "wordpress",
+    "plugin",
+    "llms-txt",
+    "ai`",
+    "content-optimization"
+  ],
+  "minimum-stability": "stable",
+  "prefer-stable": true,
+  "autoload": {
+    "psr-4": {
+      "Ambiscale\\LlmsFriendly\\": "inc/"
+    }
+  },
+  "require": {
+    "php": ">=7.4",
+    "league/html-to-markdown": "^5.1",
+    "ext-json": "*"
+  },
+  "extra": {
+    "wordpress-plugin": {
+      "slug": "ambiscale-llms-friendly",
+      "text-domain": "ambiscale-llms-friendly",
+      "main-file": "ambiscale-llms-friendly.php"
+    }
+  },
+  "authors": [
+    {
+      "name": "Ambiscale",
+      "homepage": "https://ambiscale.com/"
+    }
+  ],
+  "homepage": "https://wordpress.org/plugins/ambiscale-llms-friendly/",
+  "support": {
+    "issues": "https://wordpress.org/support/plugin/ambiscale-llms-friendly/"
+  }
+}

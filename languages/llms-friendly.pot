@@ -1,0 +1,1074 @@
+# Translation template for Ambiscale LLMs Friendly WordPress plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: Ambiscale LLMs Friendly 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/llms-friendly-wp\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2025-07-21T14:04:59+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.9.0\n"
+"X-Domain: ambiscale-llms-friendly\n"
+
+#. Plugin Name of the plugin
+#: inc/Admin/SettingsPage.php:58
+#: inc/Admin/SettingsPage.php:59
+#: inc/Admin/SettingsPage.php:78
+#: inc/Admin/SettingsPage.php:130
+msgid "Ambiscale LLMs Friendly"
+msgstr ""
+
+#. Plugin URI of the plugin
+msgid "https://wordpress.org/plugins/ambiscale-llms-friendly/"
+msgstr ""
+
+#. Description of the plugin
+msgid "A WordPress plugin providing valuable data for LLM usage."
+msgstr ""
+
+#. Author of the plugin
+msgid "Ambiscale"
+msgstr ""
+
+#. Author URI of the plugin
+msgid "https://ambiscale.com"
+msgstr ""
+
+#: inc/Admin/AdminAssets.php:93
+msgid "Sync in progress: "
+msgstr ""
+
+#: inc/Admin/AdminAssets.php:94
+#: inc/Admin/AdminAssets.php:118
+msgid " of "
+msgstr ""
+
+#: inc/Admin/AdminAssets.php:95
+msgid " posts processed ("
+msgstr ""
+
+#: inc/Admin/AdminAssets.php:96
+#: inc/Admin/AdminAssets.php:121
+#: inc/Admin/StatusRenderer.php:108
+#: inc/Admin/StatusRenderer.php:428
+msgid "Processing..."
+msgstr ""
+
+#: inc/Admin/AdminAssets.php:97
+msgid "Sync Completed"
+msgstr ""
+
+#: inc/Admin/AdminAssets.php:98
+msgid "Continue Sync"
+msgstr ""
+
+#: inc/Admin/AdminAssets.php:99
+msgid "Sync failed. Please try again."
+msgstr ""
+
+#: inc/Admin/AdminAssets.php:100
+#: inc/Admin/AdminAssets.php:126
+msgid "Request failed. Please try again."
+msgstr ""
+
+#: inc/Admin/AdminAssets.php:101
+msgid "Invalid JSON response"
+msgstr ""
+
+#: inc/Admin/AdminAssets.php:102
+msgid "Request failed with status"
+msgstr ""
+
+#: inc/Admin/AdminAssets.php:103
+#: inc/Admin/AdminAssets.php:131
+msgid "Network error"
+msgstr ""
+
+#: inc/Admin/AdminAssets.php:104
+msgid "Stopping..."
+msgstr ""
+
+#: inc/Admin/AdminAssets.php:105
+#: inc/Admin/StatusRenderer.php:432
+msgid "Stop Sync"
+msgstr ""
+
+#: inc/Admin/AdminAssets.php:106
+msgid "Failed to stop sync. Please try again."
+msgstr ""
+
+#: inc/Admin/AdminAssets.php:117
+msgid "Processing regeneration - DO NOT CLOSE WINDOW: "
+msgstr ""
+
+#: inc/Admin/AdminAssets.php:119
+msgid " files processed ("
+msgstr ""
+
+#: inc/Admin/AdminAssets.php:120
+msgid "Current file: "
+msgstr ""
+
+#: inc/Admin/AdminAssets.php:122
+msgid "Do not close or refresh this window during processing."
+msgstr ""
+
+#: inc/Admin/AdminAssets.php:123
+msgid "Generation Completed"
+msgstr ""
+
+#: inc/Admin/AdminAssets.php:124
+#: inc/Admin/StatusRenderer.php:116
+msgid "Regenerate export files"
+msgstr ""
+
+#: inc/Admin/AdminAssets.php:125
+msgid "File generation failed. Please try again."
+msgstr ""
+
+#: inc/Admin/AdminAssets.php:127
+msgid "Try reducing the amount of content or contact your hosting provider about increasing PHP limits."
+msgstr ""
+
+#: inc/Admin/AdminAssets.php:128
+msgid "Server returned an invalid response. This might be due to memory or time limits. Check your server error logs."
+msgstr ""
+
+#: inc/Admin/AdminAssets.php:129
+msgid "Invalid JSON response:"
+msgstr ""
+
+#: inc/Admin/AdminAssets.php:130
+msgid "HTTP error"
+msgstr ""
+
+#: inc/Admin/AdminAssets.php:132
+msgid "Request timed out"
+msgstr ""
+
+#: inc/Admin/AdminAssets.php:133
+msgid "Processing regeneration... Please do not close this window until completion."
+msgstr ""
+
+#: inc/Admin/AdminAssets.php:374
+#: inc/Admin/AdminAssets.php:431
+msgctxt "company name fallback"
+msgid "Ambiscale"
+msgstr ""
+
+#: inc/Admin/Metabox.php:86
+msgid "LLMs post excerpt"
+msgstr ""
+
+#: inc/Admin/Metabox.php:89
+msgid "Replaces default post excerpt in llms.txt file. Leave it empty to use default excerpt."
+msgstr ""
+
+#: inc/Admin/Metabox.php:108
+msgid "Individual markdown file"
+msgstr ""
+
+#: inc/Admin/Metabox.php:111
+msgid "If you have static markdown files generation turned off, but want to use a markdown file for this page individually."
+msgstr ""
+
+#: inc/Admin/Metabox.php:117
+msgid "Turn off static markdown file generation in plugin settings for this feature to work."
+msgstr ""
+
+#: inc/Admin/Notice.php:132
+msgid "Ambiscale LLMs Friendly: Your llms.txt file needs to be generated."
+msgstr ""
+
+#: inc/Admin/Notice.php:133
+msgid "Ambiscale LLMs Friendly: Your database needs to be synced and files generated."
+msgstr ""
+
+#: inc/Admin/Notice.php:141
+#: inc/Admin/SettingsPage.php:644
+msgid "Go to Status Page"
+msgstr ""
+
+#: inc/Admin/Settings.php:55
+msgid "Data configuration"
+msgstr ""
+
+#: inc/Admin/Settings.php:58
+msgid "Provide your ambiscale-llms-friendly data below."
+msgstr ""
+
+#: inc/Admin/Settings.php:66
+msgid "Site Name"
+msgstr ""
+
+#: inc/Admin/Settings.php:71
+msgid "Name of the site or company."
+msgstr ""
+
+#: inc/Admin/Settings.php:82
+msgid "Site Summary"
+msgstr ""
+
+#: inc/Admin/Settings.php:87
+msgid "General summary of the site."
+msgstr ""
+
+#: inc/Admin/Settings.php:88
+msgid "A short description of the site or company. What does it do? What is it for? What is it about?"
+msgstr ""
+
+#: inc/Admin/Settings.php:98
+msgid "Site Details"
+msgstr ""
+
+#: inc/Admin/Settings.php:103
+msgid "More detailed information about the site."
+msgstr ""
+
+#: inc/Admin/Settings.php:115
+msgid "Post Types"
+msgstr ""
+
+#: inc/Admin/Settings.php:118
+msgid "Select which post types you want to share with LLMs."
+msgstr ""
+
+#: inc/Admin/Settings.php:171
+msgid "Features"
+msgstr ""
+
+#: inc/Admin/Settings.php:174
+msgid "Advanced settings and features."
+msgstr ""
+
+#: inc/Admin/Settings.php:182
+msgid "Files export directory"
+msgstr ""
+
+#: inc/Admin/Settings.php:188
+msgid "wp-content/uploads"
+msgstr ""
+
+#: inc/Admin/Settings.php:189
+msgid "wp-content"
+msgstr ""
+
+#: inc/Admin/Settings.php:190
+msgid "WP root"
+msgstr ""
+
+#: inc/Admin/Settings.php:200
+msgid "Export static post content"
+msgstr ""
+
+#: inc/Admin/Settings.php:205
+#: inc/Admin/Settings.php:220
+#: inc/Admin/Settings.php:235
+msgid "Warning: Changing this setting requires re-generating the files in the Status tab."
+msgstr ""
+
+#: inc/Admin/Settings.php:205
+msgid "Export .txt files with the content of posts in markdown format. These files will be linked in llms-full.txt instead of the original posts. If you don't want to export all of them, you can choose to export individual posts on the edit page in sidebar."
+msgstr ""
+
+#: inc/Admin/Settings.php:215
+msgid "Generate llms-full.txt file"
+msgstr ""
+
+#: inc/Admin/Settings.php:220
+msgid "Generate llms-full.txt file with extended content. This file includes full post content in markdown format within the file itself."
+msgstr ""
+
+#: inc/Admin/Settings.php:230
+msgid "Place files in WordPress root"
+msgstr ""
+
+#: inc/Admin/Settings.php:235
+msgid "Place llms.txt and llms-full.txt files directly in the WordPress root directory instead of using URL rewriting. Warning: This requires write permissions to the WordPress root directory and may not work on all hosting environments. Files will be accessible directly without processing."
+msgstr ""
+
+#: inc/Admin/Settings.php:245
+msgid "Generate trimmed posts excerpts"
+msgstr ""
+
+#: inc/Admin/Settings.php:250
+msgid "Warning: Changing this setting requires re-syncing the database and re-generating the files in the Status tab."
+msgstr ""
+
+#: inc/Admin/Settings.php:250
+msgid "This option will generate an excerpt for each post in the llms.txt file if the post doesn't already have one. This way, every post will have a summary in llms.txt file. If you'd like to write post excerpt for the llms.txt file, you can do that on the post editing page in the sidebar."
+msgstr ""
+
+#: inc/Admin/Settings.php:260
+msgid "File generation chunk size"
+msgstr ""
+
+#: inc/Admin/Settings.php:265
+msgid "Number of posts to process per chunk during file generation. Lower values use less memory but take longer. Higher values are faster but may cause memory issues on some servers."
+msgstr ""
+
+#: inc/Admin/Settings.php:279
+msgid "Database sync chunk size"
+msgstr ""
+
+#: inc/Admin/Settings.php:284
+msgid "Number of posts to process per chunk during database synchronization. Lower values are safer for large sites with many posts. Higher values sync faster but may cause timeouts on some servers."
+msgstr ""
+
+#: inc/Admin/Settings.php:304
+msgid "Step 1: Database & Sync Status"
+msgstr ""
+
+#: inc/Admin/Settings.php:313
+msgid "Step 2: File/Directory Status"
+msgstr ""
+
+#: inc/Admin/Settings.php:363
+msgid "\"Site Name\" is required and cannot be empty."
+msgstr ""
+
+#: inc/Admin/Settings.php:376
+msgid "File generation chunk size must be between 50 and 2000 posts."
+msgstr ""
+
+#: inc/Admin/Settings.php:390
+msgid "Database sync chunk size must be between 10 and 500 posts."
+msgstr ""
+
+#: inc/Admin/Settings.php:404
+msgid "Warning: WordPress root directory is not writable. Files cannot be placed in root directory. Please check file permissions or use the default directory setting."
+msgstr ""
+
+#: inc/Admin/SettingsPage.php:107
+#: inc/Admin/SettingsPage.php:121
+msgid "Success!"
+msgstr ""
+
+#: inc/Admin/SettingsPage.php:113
+msgid "Error!"
+msgstr ""
+
+#: inc/Admin/SettingsPage.php:122
+msgid "Export files have been regenerated successfully using the synced database."
+msgstr ""
+
+#: inc/Admin/SettingsPage.php:218
+msgid "General"
+msgstr ""
+
+#: inc/Admin/SettingsPage.php:219
+msgid "Advanced"
+msgstr ""
+
+#: inc/Admin/SettingsPage.php:220
+#: inc/Admin/StatusRenderer.php:214
+#: inc/Admin/StatusRenderer.php:376
+msgid "Status"
+msgstr ""
+
+#: inc/Admin/SettingsPage.php:221
+msgid "Preview"
+msgstr ""
+
+#: inc/Admin/SettingsPage.php:243
+msgid "llms.txt"
+msgstr ""
+
+#: inc/Admin/SettingsPage.php:248
+msgid "llms-full.txt"
+msgstr ""
+
+#: inc/Admin/SettingsPage.php:251
+msgid "Example Post"
+msgstr ""
+
+#: inc/Admin/SettingsPage.php:298
+msgid "Preview of llms.txt"
+msgstr ""
+
+#: inc/Admin/SettingsPage.php:303
+msgid "No llms.txt file found. Make sure you have generated the file."
+msgstr ""
+
+#: inc/Admin/SettingsPage.php:309
+#: inc/Admin/SettingsPage.php:343
+msgid "Preview Notice:"
+msgstr ""
+
+#: inc/Admin/SettingsPage.php:310
+#: inc/Admin/SettingsPage.php:344
+msgid "This preview shows only the first 10,000 lines. Download the full file to see all content."
+msgstr ""
+
+#: inc/Admin/SettingsPage.php:323
+msgid "Preview of llms-full.txt"
+msgstr ""
+
+#: inc/Admin/SettingsPage.php:330
+msgid "llms-full.txt generation is disabled. Enable it in the Advanced settings to generate this file."
+msgstr ""
+
+#: inc/Admin/SettingsPage.php:337
+msgid "No llms-full.txt file found. Make sure you have generated the file."
+msgstr ""
+
+#: inc/Admin/SettingsPage.php:440
+msgid "Example Post Preview"
+msgstr ""
+
+#: inc/Admin/SettingsPage.php:445
+msgid "No post types are enabled in the settings."
+msgstr ""
+
+#: inc/Admin/SettingsPage.php:459
+msgid "No published posts found for the enabled post types."
+msgstr ""
+
+#: inc/Admin/SettingsPage.php:485
+#: inc/Core/Plugin.php:237
+#: inc/Core/Plugin.php:299
+#: inc/Core/Plugin.php:554
+msgid "You do not have permission to perform this action."
+msgstr ""
+
+#: inc/Admin/SettingsPage.php:490
+msgid "Too many regeneration attempts. Please wait before trying again."
+msgstr ""
+
+#: inc/Admin/SettingsPage.php:546
+#: inc/Admin/StatusRenderer.php:134
+msgid "Last generation:"
+msgstr ""
+
+#: inc/Admin/SettingsPage.php:550
+msgid "No generation time recorded yet."
+msgstr ""
+
+#: inc/Admin/SettingsPage.php:564
+msgid "This plugin makes things easier by creating an llms.txt file that neatly organizes all the important info from your site. This helps Large Language Models (LLMs) understand and process your content way better. Since everything's in one spot, LLMs can quickly grab the key details and give you accurate summaries or answers . This means any AI tools you're using—like chatbots or content analyzers—are always working with the most relevant and current data from your site."
+msgstr ""
+
+#: inc/Admin/SettingsPage.php:566
+msgid "But it's not just about bringing all the info together; the plugin also helps your company create a smoother, AI-friendly workflow. It cuts out all that manual exporting and guesswork, so you can avoid mistakes and lighten your team's load, letting them focus on the more important stuff. This boost in efficiency can lead to faster project turnaround, better accuracy for your AI tools, and a generally improved experience for everyone involved, both inside your company and for visitors to your site."
+msgstr ""
+
+#: inc/Admin/SettingsPage.php:613
+msgid "Database Sync"
+msgstr ""
+
+#: inc/Admin/SettingsPage.php:615
+msgid "Synced"
+msgstr ""
+
+#: inc/Admin/SettingsPage.php:616
+msgid "Not Synced"
+msgstr ""
+
+#: inc/Admin/SettingsPage.php:621
+msgid "Quick Status"
+msgstr ""
+
+#: inc/Admin/SettingsPage.php:626
+#: inc/Admin/StatusRenderer.php:251
+msgid "File Name"
+msgstr ""
+
+#: inc/Admin/SettingsPage.php:627
+#: inc/Admin/StatusRenderer.php:252
+msgid "File Status"
+msgstr ""
+
+#: inc/Admin/SettingsPage.php:647
+msgid "Visit the status page to generate files, sync your database, and check detailed system status."
+msgstr ""
+
+#: inc/Admin/StatusRenderer.php:33
+msgid "LLMs data and files regeneration"
+msgstr ""
+
+#. translators: %1$s: file name, %2$d: number of posts
+#: inc/Admin/StatusRenderer.php:65
+#: inc/Services/FileContentManager.php:1188
+#: inc/Services/FileContentManager.php:1197
+msgid "Processing %1$s... (%2$d posts)"
+msgstr ""
+
+#. translators: %1$s is current file.
+#: inc/Admin/StatusRenderer.php:72
+msgid "Starting %1$s..."
+msgstr ""
+
+#: inc/Admin/StatusRenderer.php:82
+msgid "File generation is running... Please do not close this window until completion."
+msgstr ""
+
+#: inc/Admin/StatusRenderer.php:93
+msgid "Sync Required"
+msgstr ""
+
+#: inc/Admin/StatusRenderer.php:95
+msgid "File generation requires a complete database sync. Please complete the sync process before regenerating files."
+msgstr ""
+
+#: inc/Admin/StatusRenderer.php:99
+msgid "Ready"
+msgstr ""
+
+#: inc/Admin/StatusRenderer.php:101
+msgid "Click the button to regenerate all the export files using the synced database content."
+msgstr ""
+
+#: inc/Admin/StatusRenderer.php:162
+msgid "Below is the status of your export directory and generated files:"
+msgstr ""
+
+#: inc/Admin/StatusRenderer.php:183
+msgid "Export Directory Path"
+msgstr ""
+
+#: inc/Admin/StatusRenderer.php:187
+msgid "Directory Exists"
+msgstr ""
+
+#: inc/Admin/StatusRenderer.php:191
+msgid "Directory Writable"
+msgstr ""
+
+#: inc/Admin/StatusRenderer.php:195
+msgid "File Location Mode"
+msgstr ""
+
+#: inc/Admin/StatusRenderer.php:197
+msgid "WordPress Root Directory"
+msgstr ""
+
+#: inc/Admin/StatusRenderer.php:198
+msgid "Export Directory with URL Rewriting"
+msgstr ""
+
+#: inc/Admin/StatusRenderer.php:205
+msgid "Root Directory Writable"
+msgstr ""
+
+#: inc/Admin/StatusRenderer.php:213
+msgid "Directory Property"
+msgstr ""
+
+#: inc/Admin/StatusRenderer.php:242
+msgid "Open file"
+msgstr ""
+
+#: inc/Admin/StatusRenderer.php:253
+msgid "Action"
+msgstr ""
+
+#: inc/Admin/StatusRenderer.php:318
+msgid "Database Status"
+msgstr ""
+
+#: inc/Admin/StatusRenderer.php:325
+msgid "Database tables are missing. Please deactivate and reactivate the plugin."
+msgstr ""
+
+#: inc/Admin/StatusRenderer.php:343
+msgid "Ambiscale LLMs Friendly Database Tables"
+msgstr ""
+
+#: inc/Admin/StatusRenderer.php:347
+msgid "Total Published Posts &amp; Pages"
+msgstr ""
+
+#: inc/Admin/StatusRenderer.php:351
+msgid "Synced Posts in Ambiscale LLMs Friendly Database"
+msgstr ""
+
+#: inc/Admin/StatusRenderer.php:355
+msgid "Synced Posts Needing Update"
+msgstr ""
+
+#: inc/Admin/StatusRenderer.php:367
+msgid "Synced Posts by Type"
+msgstr ""
+
+#: inc/Admin/StatusRenderer.php:375
+msgid "Database Property"
+msgstr ""
+
+#: inc/Admin/StatusRenderer.php:387
+msgid "Post Synchronization"
+msgstr ""
+
+#. translators: %1$d is processed posts, %2$d is total posts, %3$s is percentage.
+#: inc/Admin/StatusRenderer.php:403
+msgid "Sync in progress: %1$d of %2$d posts processed (%3$s%%)"
+msgstr ""
+
+#: inc/Admin/StatusRenderer.php:414
+msgid "Sync is running..."
+msgstr ""
+
+#: inc/Admin/StatusRenderer.php:436
+msgid "Sync Posts to Database"
+msgstr ""
+
+#: inc/Admin/StatusRenderer.php:444
+msgid "Are you sure you want to clear the sync database? This will remove all cached post data and you will need to sync again."
+msgstr ""
+
+#: inc/Admin/StatusRenderer.php:448
+msgid "Clear Sync Database"
+msgstr ""
+
+#: inc/Admin/StatusRenderer.php:457
+msgid "Sync posts to the database for efficient processing. Large sites will sync automatically in batches. Use the Stop button to halt the process at any time."
+msgstr ""
+
+#: inc/Admin/StatusRenderer.php:471
+msgid "Database empty - Run initial sync"
+msgstr ""
+
+#: inc/Admin/StatusRenderer.php:477
+msgid "All up to date"
+msgstr ""
+
+#: inc/Core/Plugin.php:174
+msgid "Settings"
+msgstr ""
+
+#: inc/Core/Plugin.php:232
+#: inc/Core/Plugin.php:291
+#: inc/Core/Plugin.php:549
+msgid "Security check failed."
+msgstr ""
+
+#. translators: %d: post ID
+#: inc/Core/Plugin.php:428
+msgid "Post %d updated. Please regenerate files manually to ensure it appears in the correct location."
+msgstr ""
+
+#: inc/Core/Plugin.php:568
+msgid "Sync database cleared successfully. You can now sync your posts again."
+msgstr ""
+
+#: inc/Core/Plugin.php:604
+msgid "Sync stopped successfully. You can continue where you left off."
+msgstr ""
+
+#: inc/Core/Plugin.php:638
+#: inc/Core/Plugin.php:668
+msgid "Files generated successfully."
+msgstr ""
+
+#. translators: %d: number of files generated
+#: inc/Services/FileContentManager.php:102
+msgid "Successfully generated %d file."
+msgid_plural "Successfully generated %d files."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of files that failed
+#: inc/Services/FileContentManager.php:115
+msgid "%d file failed to generate."
+msgid_plural "%d files failed to generate."
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/Services/FileContentManager.php:207
+#: inc/Services/FileContentManager.php:297
+#: inc/Services/FileContentManager.php:974
+#: inc/Services/FileContentManager.php:1134
+msgid "Failed to write file header."
+msgstr ""
+
+#: inc/Services/FileContentManager.php:236
+#: inc/Services/FileContentManager.php:326
+#: inc/Services/FileContentManager.php:1004
+#: inc/Services/FileContentManager.php:1227
+msgid "Failed to write file footer."
+msgstr ""
+
+#. translators: %1$s: filename, %2$d: number of posts processed
+#: inc/Services/FileContentManager.php:252
+#: inc/Services/FileContentManager.php:342
+#: inc/Services/FileContentManager.php:1020
+msgid "%1$s file generated successfully with %2$d posts."
+msgstr ""
+
+#. translators: %1$s: filename, %2$s: error message
+#: inc/Services/FileContentManager.php:264
+#: inc/Services/FileContentManager.php:354
+#: inc/Services/FileContentManager.php:1032
+msgid "Failed to generate %1$s file: %2$s"
+msgstr ""
+
+#. translators: %s: File name.
+#: inc/Services/FileContentManager.php:394
+msgid "Failed to save %s file."
+msgstr ""
+
+#. translators: %s: File name.
+#: inc/Services/FileContentManager.php:404
+msgid "%s file saved successfully."
+msgstr ""
+
+#: inc/Services/FileContentManager.php:894
+msgid "File generation is already in progress."
+msgstr ""
+
+#: inc/Services/FileContentManager.php:1051
+msgid "No file generation in progress."
+msgstr ""
+
+#: inc/Services/FileContentManager.php:1061
+msgid "Generation progress not found."
+msgstr ""
+
+#: inc/Services/FileContentManager.php:1091
+msgid "Generation timed out after 30 minutes. Please try again or contact support if you have a very large site."
+msgstr ""
+
+#: inc/Services/FileContentManager.php:1123
+msgid "Starting static post files generation..."
+msgstr ""
+
+#. translators: %s: file name
+#: inc/Services/FileContentManager.php:1148
+msgid "Starting %s..."
+msgstr ""
+
+#. translators: %d: number of files generated
+#: inc/Services/FileContentManager.php:1254
+msgid "Successfully generated %d file(s)."
+msgstr ""
+
+#. translators: %s: file name
+#: inc/Services/FileContentManager.php:1276
+msgid "Completed %s. Starting next file..."
+msgstr ""
+
+#. translators: %s: error message
+#: inc/Services/FileContentManager.php:1300
+msgid "Failed to generate static files: %s"
+msgstr ""
+
+#. translators: %1$d: number of files, %2$d: number of static files
+#: inc/Services/FileContentManager.php:1325
+msgid "Successfully generated %1$d file(s) and %2$d static post files."
+msgstr ""
+
+#. translators: %d: number of static files
+#: inc/Services/FileContentManager.php:1331
+msgid "Successfully generated %d static post files."
+msgstr ""
+
+#: inc/Services/FileContentManager.php:1358
+msgid "Completed static files. Continuing..."
+msgstr ""
+
+#. translators: %d: number of static files processed
+#: inc/Services/FileContentManager.php:1368
+msgid "Generating static post files... (%d processed)"
+msgstr ""
+
+#. translators: %s: error message
+#: inc/Services/FileContentManager.php:1392
+msgid "Error generating files: %s"
+msgstr ""
+
+#: inc/Services/FileContentManager.php:1401
+msgid "Unknown generation step."
+msgstr ""
+
+#. translators: %1$d: files processed, %2$d: failed files
+#: inc/Services/FileContentManager.php:1607
+msgid "Processed %1$d static files (%2$d failed)."
+msgstr ""
+
+#: inc/Services/IncrementalUpdateService.php:68
+msgid "Too many post IDs provided. Maximum 1000 allowed."
+msgstr ""
+
+#: inc/Services/IncrementalUpdateService.php:78
+msgid "No posts require incremental updates."
+msgstr ""
+
+#. translators: %1$d: number of posts updated, %2$d: number of files updated incrementally, %3$d: number of files regenerated
+#: inc/Services/IncrementalUpdateService.php:107
+msgid "Updated %1$d posts. %2$d files updated incrementally, %3$d files regenerated."
+msgstr ""
+
+#. translators: %s: error message
+#: inc/Services/IncrementalUpdateService.php:120
+msgid "Incremental update failed: %s"
+msgstr ""
+
+#. translators: %s: file name
+#: inc/Services/IncrementalUpdateService.php:145
+msgid "File %s does not exist, falling back to full regeneration."
+msgstr ""
+
+#. translators: %s: error message
+#: inc/Services/IncrementalUpdateService.php:188
+msgid "Failed to insert new posts in correct post type section: %s. Full regeneration may be needed."
+msgstr ""
+
+#: inc/Services/IncrementalUpdateService.php:189
+msgid "Unknown error"
+msgstr ""
+
+#. translators: %1$s: file name, %2$d: number of posts updated
+#: inc/Services/IncrementalUpdateService.php:199
+msgid "Successfully updated %2$d posts in %1$s incrementally."
+msgstr ""
+
+#. translators: %1$s: file name, %2$s: error message
+#: inc/Services/IncrementalUpdateService.php:211
+msgid "Incremental update failed for %1$s: %2$s. Falling back to full regeneration."
+msgstr ""
+
+#. translators: %d: post ID
+#: inc/Services/IncrementalUpdateService.php:315
+msgid "Failed to append post %d to file."
+msgstr ""
+
+#. translators: %s: post type
+#: inc/Services/IncrementalUpdateService.php:467
+msgid "No existing posts found for post type %s. Full regeneration may be needed to create the section."
+msgstr ""
+
+#: inc/Services/IncrementalUpdateService.php:490
+msgid "Invalid insertion position: beyond file end."
+msgstr ""
+
+#. translators: %s: error message
+#: inc/Services/IncrementalUpdateService.php:505
+msgid "Failed to insert content: %s"
+msgstr ""
+
+#: inc/Services/IncrementalUpdateService.php:526
+msgid "Failed to read file for insertion."
+msgstr ""
+
+#: inc/Services/IncrementalUpdateService.php:540
+msgid "Failed to write file after insertion."
+msgstr ""
+
+#: inc/Services/IncrementalUpdateService.php:570
+msgid "Failed to acquire read lock on source file."
+msgstr ""
+
+#: inc/Services/IncrementalUpdateService.php:595
+msgid "Failed to open files for streaming insertion."
+msgstr ""
+
+#: inc/Services/IncrementalUpdateService.php:607
+msgid "Failed to read source file during streaming insertion."
+msgstr ""
+
+#: inc/Services/IncrementalUpdateService.php:611
+msgid "Failed to write to temp file during streaming insertion."
+msgstr ""
+
+#: inc/Services/IncrementalUpdateService.php:619
+msgid "Failed to write new content during streaming insertion."
+msgstr ""
+
+#: inc/Services/IncrementalUpdateService.php:627
+msgid "Failed to read remaining content during streaming insertion."
+msgstr ""
+
+#: inc/Services/IncrementalUpdateService.php:631
+msgid "Failed to write remaining content during streaming insertion."
+msgstr ""
+
+#: inc/Services/IncrementalUpdateService.php:663
+msgid "Failed to replace original file after streaming insertion."
+msgstr ""
+
+#: inc/Services/IncrementalUpdateService.php:706
+msgid "Failed to read file for update."
+msgstr ""
+
+#: inc/Services/IncrementalUpdateService.php:718
+msgid "Failed to write updated file content."
+msgstr ""
+
+#: inc/Services/IncrementalUpdateService.php:754
+msgid "Failed to open files for streaming update."
+msgstr ""
+
+#. translators: %s: error message
+#: inc/Services/IncrementalUpdateService.php:803
+msgid "Streaming file update failed: %s"
+msgstr ""
+
+#: inc/Services/MdFormatService.php:62
+msgid "This content is not available for search engine bots."
+msgstr ""
+
+#: inc/Services/MdFormatService.php:63
+msgid "Access Denied"
+msgstr ""
+
+#: inc/Services/PostSyncService.php:62
+msgid "Sync is already running. Please wait for it to complete."
+msgstr ""
+
+#: inc/Services/PostSyncService.php:88
+msgid "All posts are already up to date. No sync needed."
+msgstr ""
+
+#. translators: %1$d: number of posts already processed, %2$d: total number of posts to sync
+#: inc/Services/PostSyncService.php:111
+msgid "Continuing sync..."
+msgstr ""
+
+#. translators: %s: error message describing what went wrong during sync
+#: inc/Services/PostSyncService.php:125
+msgid "Sync failed: %s"
+msgstr ""
+
+#: inc/Services/PostSyncService.php:150
+msgid "No post types are enabled for sync."
+msgstr ""
+
+#. translators: %1$d: number of posts processed, %2$d: number of errors encountered
+#: inc/Services/PostSyncService.php:254
+msgid "Sync completed. Processed %1$d posts with %2$d errors."
+msgstr ""
+
+#. translators: %d: number of posts successfully processed
+#: inc/Services/PostSyncService.php:256
+msgid "Sync completed. Processed %d posts."
+msgstr ""
+
+#. translators: %d: total number of posts to sync
+#: inc/Services/PostSyncService.php:274
+msgid "Starting initial sync of %d posts. Converting content to markdown format..."
+msgstr ""
+
+#. translators: %1$d: number of posts processed so far, %2$d: total number of posts to process
+#: inc/Services/PostSyncService.php:279
+msgid "Processed %1$d of %2$d posts..."
+msgstr ""
+
+#: inc/Services/PostSyncService.php:555
+msgid "Sync is currently running. Please wait for it to complete before generating files."
+msgstr ""
+
+#: inc/Services/PostSyncService.php:568
+msgid "No post types are enabled for sync. Please enable at least one post type in settings."
+msgstr ""
+
+#: inc/Services/PostSyncService.php:585
+msgid "Database is empty. Please run \"Sync Posts to Database\" first."
+msgstr ""
+
+#. translators: %d: number of posts that need updating
+#: inc/Services/PostSyncService.php:598
+msgid "%d posts need updating. Please run \"Sync Posts to Database\" to update them."
+msgstr ""
+
+#. translators: %d: number of missing posts
+#: inc/Services/PostSyncService.php:614
+msgid "%d posts are missing from the database. Please run \"Sync Posts to Database\" to sync them."
+msgstr ""
+
+#: inc/Services/PostSyncService.php:626
+msgid "Database sync is complete. Click \"Regenerate export files\" to start processing. Do not close this window during processing."
+msgstr ""
+
+#: inc/Services/PostSyncService.php:710
+msgid "No sync in progress."
+msgstr ""
+
+#: inc/Services/StaticPostService.php:60
+msgid "Static post generation is already in progress."
+msgstr ""
+
+#: inc/Services/StaticPostService.php:75
+msgid "Static post content export is disabled."
+msgstr ""
+
+#. translators: %d: number of files generated
+#: inc/Services/StaticPostService.php:107
+msgid "Successfully generated %d static post file."
+msgid_plural "Successfully generated %d static post files."
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/Services/StaticPostService.php:117
+msgid "Some post types encountered errors."
+msgstr ""
+
+#. translators: %s: error message
+#: inc/Services/StaticPostService.php:133
+msgid "Error generating static files: %s"
+msgstr ""
+
+#. translators: %s: post type name
+#: inc/Services/StaticPostService.php:168
+msgid "No posts found for post type %s."
+msgstr ""
+
+#. translators: %1$s: post type name, %2$d: number of files
+#: inc/Services/StaticPostService.php:220
+msgid "Generated %2$d files for post type %1$s."
+msgstr ""
+
+#: inc/Services/StaticPostService.php:239
+msgid "Static file generation skipped for this post."
+msgstr ""
+
+#: inc/Services/StaticPostService.php:251
+msgid "File path not found for post."
+msgstr ""
+
+#. translators: %s: file path
+#: inc/Services/StaticPostService.php:268
+msgid "Static file generated: %s"
+msgstr ""
+
+#. translators: %s: file path
+#: inc/Services/StaticPostService.php:277
+msgid "Failed to write static file: %s"
+msgstr ""
+
+#. translators: %s: error message
+#: inc/Services/StaticPostService.php:287
+msgid "Error generating static file: %s"
+msgstr ""
+
+#: inc/Services/StaticPostService.php:324
+msgid "Post not found in synced database."
+msgstr ""
+
+#: inc/Services/StaticPostService.php:353
+msgid "No static file found for this post."
+msgstr ""
+
+#. translators: %s: file path
+#: inc/Services/StaticPostService.php:372
+msgid "Static file removed: %s"
+msgstr ""
+
+#. translators: %s: file path
+#: inc/Services/StaticPostService.php:381
+msgid "Failed to remove static file: %s"
+msgstr ""
+
+#: inc/Services/StaticPostService.php:390
+msgid "Static file already removed or does not exist."
+msgstr ""
+
+#: inc/Services/StaticPostService.php:513
+msgid "All static post files have been cleaned up."
+msgstr ""
+
+#. translators: %s: error message
+#: inc/Services/StaticPostService.php:520
+msgid "Error cleaning up static files: %s"
+msgstr ""

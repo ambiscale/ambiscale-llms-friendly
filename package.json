@@ -1,0 +1,40 @@
+{
+  "name": "ambiscale-llms-friendly",
+  "version": "1.0.0",
+	"license": "GPL-3.0",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "webpack --mode production",
+    "build:dev": "webpack --mode development",
+    "watch": "webpack --watch",
+    "assets:version": "echo \"Current build: $(node -p 'require(\"./dist/asset-manifest.json\")' 2>/dev/null || echo 'No manifest found - run npm run build first')\"",
+    "build:production": "npm run build:clean && npm run build:assets && npm run build:copy && npm run build:composer-clean && npm run build:composer-prod && npm run build:zip && npm run build:cleanup && npm run build:restore",
+    "build:zip-only": "npm run build:clean && npm run build:assets && npm run build:copy && npm run build:composer-clean && npm run build:composer-prod && npm run build:zip && npm run build:cleanup",
+    "build:clean": "rm -rf build/ && mkdir -p build/ambiscale-llms-friendly",
+    "build:assets": "webpack --mode=production",
+    "build:copy": "rsync -av --exclude-from=.buildignore ./ build/ambiscale-llms-friendly/",
+    "build:composer-clean": "node -e \"const pkg=JSON.parse(require('fs').readFileSync('composer.json','utf8')); delete pkg['require-dev']; delete pkg.scripts; delete pkg.config; require('fs').writeFileSync('build/ambiscale-llms-friendly/composer.json', JSON.stringify(pkg,null,2));\"",
+    "build:composer-prod": "cd build/ambiscale-llms-friendly && composer install --no-dev --optimize-autoloader",
+    "build:zip": "cd build && zip -r ../ambiscale-llms-friendly-production.zip ambiscale-llms-friendly/",
+    "build:cleanup": "rm -rf build/",
+    "build:restore": "composer install --no-interaction",
+    "phpcs:test": "vendor/bin/phpcs --runtime-set ignore_warnings_on_exit 1 ${npm_config_file}",
+    "phpcs:fixtest": "vendor/bin/phpcbf && vendor/bin/phpcs --runtime-set ignore_warnings_on_exit 1 ${npm_config_file}",
+    "phpcs:autofix": "vendor/bin/phpcbf",
+    "makepot": "wp i18n make-pot . languages/ambiscale-llms-friendly.pot --domain=ambiscale-llms-friendly --headers='{\"POT-Creation-Date\":\"$(date -u +'%Y-%m-%d %H:%M%z')\",\"Project-Id-Version\":\"Ambiscale LLMs Friendly 1.0.0\",\"Report-Msgid-Bugs-To\":\"https://github.com/ambiscale/ambiscale-llms-friendly/issues\"}' --exclude=node_modules,vendor,dist"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.26.10",
+    "@babel/preset-env": "^7.26.9",
+    "babel-loader": "^10.0.0",
+    "css-loader": "^7.1.2",
+    "css-minimizer-webpack-plugin": "^7.0.2",
+    "mini-css-extract-plugin": "^2.9.2",
+    "sass": "^1.85.1",
+    "sass-loader": "^16.0.5",
+    "terser-webpack-plugin": "^5.3.14",
+    "webpack": "^5.98.0",
+    "webpack-cli": "^6.0.1",
+    "webpack-dev-server": "^5.2.0"
+  }
+}
